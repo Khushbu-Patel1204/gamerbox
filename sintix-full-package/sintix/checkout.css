@@ -1,0 +1,186 @@
+/* checkout.css */
+.checkout-section {
+    padding: 60px 0 90px;
+    background: #0d0e1b;
+}
+
+/* Booking summary banner */
+.booking-summary-banner {
+    background: #090a14;
+    border: 1px solid rgba(173, 42, 253, 0.3);
+    border-radius: 4px;
+    padding: 25px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+.summary-details h4 {
+    font-size: 20px;
+    color: #ffffff;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+.summary-details p {
+    font-size: 16px;
+    color: #727489;
+    margin-bottom: 0;
+}
+.accent-color {
+    color: #bfe0f7;
+    text-shadow: 0 0 5px rgba(191, 224, 247, 0.5);
+}
+.btn-change-booking {
+    vertical-align: middle;
+}
+
+/* Error Alert Box */
+.error-summary-box {
+    background: rgba(255, 107, 112, 0.1);
+    border: 1px solid #ff6b70;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+.error-summary-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff6b70;
+    margin-bottom: 10px;
+}
+.error-list {
+    margin-bottom: 0;
+    padding-left: 0;
+    list-style: none;
+}
+.error-list li {
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+.error-list li span {
+    color: #ff6b70;
+    margin-right: 8px;
+}
+
+/* Forms Card */
+.form-card {
+    background: #090a14;
+    border: 1px solid rgba(173, 42, 253, 0.2);
+    border-radius: 4px;
+    padding: 30px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    height: 100%;
+}
+.card-title {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 25px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 12px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    font-size: 15px;
+    color: #bfe0f7;
+    margin-bottom: 8px;
+    display: block;
+}
+.form-group label .required {
+    color: #ff6b70;
+}
+
+/* Custom form inputs */
+.form-control-custom {
+    display: block;
+    width: 100%;
+    height: 48px;
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #ffffff;
+    background-color: #151728;
+    border: 1px solid rgba(191, 224, 247, 0.3);
+    border-radius: 4px;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    font-family: 'Oswald', sans-serif;
+}
+.form-control-custom:focus {
+    border-color: #ad2afd;
+    outline: 0;
+    box-shadow: 0 0 8px rgba(173, 42, 253, 0.5);
+    background-color: #1a1c32;
+}
+
+.invalid-feedback-custom {
+    display: none;
+    color: #ff6b70;
+    font-size: 13px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+.form-control-custom.is-invalid {
+    border-color: #ff6b70;
+    box-shadow: 0 0 8px rgba(255, 107, 112, 0.3);
+}
+
+.secure-badge {
+    margin-top: 30px;
+    text-align: center;
+    color: #727489;
+    font-size: 14px;
+    padding: 10px;
+    background: rgba(255,255,255,0.02);
+    border-radius: 4px;
+}
+.secure-badge span {
+    color: #bfe0f7;
+    margin-right: 6px;
+}
+
+.checkout-footer {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Overlay Processing Modal */
+.payment-processing-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(13, 14, 27, 0.95);
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.overlay-content {
+    text-align: center;
+    color: #ffffff;
+}
+.loader-spinner {
+    border: 6px solid #151728;
+    border-top: 6px solid #bfe0f7;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin-loader 1s linear infinite;
+    margin: 0 auto 25px;
+    box-shadow: 0 0 15px rgba(191, 224, 247, 0.3);
+}
+@keyframes spin-loader {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.overlay-content h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.overlay-content p {
+    color: #727489;
+    font-size: 16px;
+}

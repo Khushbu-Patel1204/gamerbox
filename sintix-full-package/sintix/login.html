@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GamersBox - Login / Register</title>
+<!-- Stylesheets -->
+<link href="css/bootstrap.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/responsive.css" rel="stylesheet">
+<link href="login.css" rel="stylesheet">
+
+<link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+<link rel="icon" href="images/favicon.png" type="image/x-icon">
+
+<!-- Responsive -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+<!--[if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script><![endif]-->
+<!--[if lt IE 9]><script src="js/respond.js"></script><![endif]-->
+</head>
+
+<body>
+
+<div class="page-wrapper">
+    <!-- Preloader -->
+    <div class="preloader"><div class="icon"></div></div>
+
+    <!-- Main Header -->
+    <header class="main-header header-style-one">
+        <div class="header-container">
+            <div class="bg-shape-box"><div class="bg-shape"></div></div>
+
+            <!-- Header Top -->
+            <div class="header-top">
+                <div class="inner clearfix">
+                    <div class="top-left">
+                         <br>
+                    </div>
+                    <div class="top-right">
+                        <ul class="info clearfix">
+                            <br>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Header Upper -->
+            <div class="header-upper">
+                <div class="inner-container clearfix">
+                    <!--Logo-->
+                    <div class="logo-box">
+                        <div class="logo"><a href="index.html" title="GamersBox"><img src="images/logo.png" alt="GamersBox" title="GamersBox"></a></div>
+                    </div>
+
+                    <!--Nav Box-->
+                    <div class="nav-outer clearfix">
+                        <!--Mobile Navigation Toggler-->
+                        <div class="mobile-nav-toggler"><span class="icon flaticon-menu-2"></span></div>
+
+                        <!-- Main Menu -->
+                        <nav class="main-menu navbar-expand-md navbar-light">
+                            <div class="collapse navbar-collapse show clearfix" id="navbarSupportedContent">
+                                <ul class="navigation clearfix">
+                                    <li><a href="index.html">Home</a></li>
+                                    <li class="dropdown"><a href="about.html">About</a>
+                                        <ul>
+                                            <li><a href="about.html">About Us</a></li>
+                                            <li><a href="team.html">Our Team</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="dropdown"><a href="games.html">Games</a>
+                                        <ul>
+                                            <li><a href="game-details.html">Indoor Cricket Arena</a></li>
+                                            <li><a href="game-details.html">Mini Diggers</a></li>
+                                            <li><a href="game-details.html">VR Games And Arcade Games</a></li>
+                                            <li><a href="game-details.html">VR Gaming Arena By Another World</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="gallery.html">Gallery</a></li>
+                                    <li><a href="contact.html">Contact</a></li>
+                                </ul>
+                            </div>
+                        </nav>
+                        <!-- Main Menu End-->
+                        
+                        <ul class="social-links clearfix">
+                            <li><a href="#"><span class="fab fa-facebook-square"></span></a></li>
+                            <li><a href="#"><span class="fab fa-instagram"></span></a></li>
+                            <li><a href="#"><span class="fab fa-linkedin-in"></span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!--End Header Upper-->
+        </div>
+
+        <!-- Sticky Header  -->
+        <div class="sticky-header">
+            <div class="auto-container clearfix">
+                <!--Logo-->
+                <div class="logo pull-left">
+                    <a href="index.html" title=""><img src="images/sticky-logo.png" alt="" title=""></a>
+                </div>
+                <!--Right Col-->
+                <div class="pull-right">
+                    <!-- Main Menu -->
+                    <nav class="main-menu clearfix">
+                        <!--Menu will come through JS-->
+                    </nav>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu  -->
+        <div class="mobile-menu">
+            <div class="menu-backdrop"></div>
+            <div class="close-btn"><span class="icon flaticon-cancel"></span></div>
+            
+            <nav class="menu-box">
+                <div class="nav-logo"><a href="index.html"><img src="images/logo.png" alt="" title=""></a></div>
+                <div class="menu-outer"></div>
+                <div class="social-links">
+                    <ul class="clearfix">
+                        <li><a href="#"><span class="fab fa-facebook-square"></span></a></li>
+                        <li><a href="#"><span class="fab fa-instagram"></span></a></li>
+                        <li><a href="#"><span class="fab fa-linkedin-in"></span></a></li>
+                        <li><a href="#"><span class="fab fa-youtube"></span></a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- End Main Header -->
+
+    <!--Page Title-->
+    <section class="page-banner" style="background-image:url(images/background/bg-banner-1.jpg);">
+        <div class="top-pattern-layer"></div>
+        <div class="banner-inner">
+            <div class="auto-container">
+                <div class="inner-container clearfix">
+                    <ul class="bread-crumb clearfix">
+                        <li><a href="index.html">Home</a></li>
+                        <li>Account</li>
+                    </ul>
+                    <h1>Sign In / Register</h1>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--End Page Banner-->
+
+    <!--Login Section-->
+    <section class="login-section">
+        <div class="auto-container">
+            <div class="row justify-content-center clearfix">
+                <div class="col-lg-6 col-md-8 col-sm-12">
+                    <div class="form-card">
+                        
+                        <!-- Toggle Tabs -->
+                        <div class="form-tabs-header">
+                            <button type="button" id="tab-login" class="tab-btn active-tab">Log In</button>
+                            <button type="button" id="tab-register" class="tab-btn">Register</button>
+                        </div>
+                        
+                        <!-- Alert Box for success status -->
+                        <div id="success-alert" class="success-alert-box" style="display: none;">
+                            <span class="icon fa fa-check-circle"></span>
+                            <span id="success-alert-text"></span>
+                        </div>
+
+                        <!-- Login Form -->
+                        <form id="login-form" novalidate>
+                            <div class="form-group">
+                                <label for="login-email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="login-email" class="form-control-custom" placeholder="Enter your email">
+                                <div class="invalid-feedback-custom" id="login-email-error">Please enter a valid email address.</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="login-password">Password <span class="required">*</span></label>
+                                <input type="password" id="login-password" class="form-control-custom" placeholder="Enter your password">
+                                <div class="invalid-feedback-custom" id="login-password-error">Password must be at least 8 characters long.</div>
+                            </div>
+                            
+                            <div class="form-group remember-me-box">
+                                <div class="custom-checkbox-wrapper">
+                                    <input type="checkbox" id="remember-me" class="custom-checkbox-input">
+                                    <label for="remember-me" class="custom-checkbox-label">Remember me</label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-submit-box">
+                                <button type="submit" class="theme-btn btn-style-one"><span class="btn-title">Log In</span></button>
+                            </div>
+                            
+                            <div class="switch-form-prompt">
+                                <p>Don't have an account? <a href="#" id="link-to-register" class="switch-link">Register here</a></p>
+                            </div>
+                        </form>
+
+                        <!-- Register Form -->
+                        <form id="register-form" style="display: none;" novalidate>
+                            <div class="row clearfix">
+                                <div class="col-lg-6 col-md-6 col-sm-12 form-group">
+                                    <label for="register-first-name">First Name <span class="required">*</span></label>
+                                    <input type="text" id="register-first-name" class="form-control-custom" placeholder="First name">
+                                    <div class="invalid-feedback-custom" id="register-first-name-error">First name is required.</div>
+                                </div>
+                                <div class="col-lg-6 col-md-6 col-sm-12 form-group">
+                                    <label for="register-last-name">Last Name <span class="required">*</span></label>
+                                    <input type="text" id="register-last-name" class="form-control-custom" placeholder="Last name">
+                                    <div class="invalid-feedback-custom" id="register-last-name-error">Last name is required.</div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="register-email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="register-email" class="form-control-custom" placeholder="Enter your email">
+                                <div class="invalid-feedback-custom" id="register-email-error">Please enter a valid email address.</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="register-password">Password <span class="required">*</span></label>
+                                <input type="password" id="register-password" class="form-control-custom" placeholder="Minimum 8 characters">
+                                <div class="invalid-feedback-custom" id="register-password-error">Password must be at least 8 characters long.</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="register-confirm-password">Confirm Password <span class="required">*</span></label>
+                                <input type="password" id="register-confirm-password" class="form-control-custom" placeholder="Repeat your password">
+                                <div class="invalid-feedback-custom" id="register-confirm-password-error">Passwords must match.</div>
+                            </div>
+                            
+                            <div class="form-submit-box">
+                                <button type="submit" class="theme-btn btn-style-one"><span class="btn-title">Register</span></button>
+                            </div>
+                            
+                            <div class="switch-form-prompt">
+                                <p>Already have an account? <a href="#" id="link-to-login" class="switch-link">Log in here</a></p>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Footer -->
+    <footer class="main-footer">
+        <div class="top-pattern-layer-dark"></div>
+        <div class="auto-container">
+            <div class="widgets-section">
+                <div class="row clearfix">
+                    <div class="column col-lg-4 col-md-6 col-sm-12">
+                        <div class="footer-widget logo-widget">
+                            <div class="widget-title"><h3>About us</h3></div>
+                            <div class="text">GamersBox is the ultimate year-round indoor sports and virtual gaming arena. Bring your friends, family, and teammates to level up your game.</div>
+                        </div>
+                    </div>
+                    <div class="column col-lg-5 col-md-6 col-sm-12">
+                        <div class="footer-widget links-widget">
+                            <div class="widget-content">
+                                <div class="row clearfix">
+                                    <div class="column col-lg-6 col-md-6 col-sm-12">
+                                        <div class="widget-title"><h3>Explore</h3></div>
+                                        <ul class="list">
+                                            <li><a href="about.html">About</a></li>
+                                            <li><a href="games.html">Our Games</a></li>
+                                            <li><a href="contact.html">Contact Us</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="column col-lg-6 col-md-6 col-sm-12">
+                                        <div class="widget-title"><h3>Our Arenas</h3></div>
+                                        <ul class="list">
+                                            <li><a href="game-details.html">Indoor Cricket</a></li>
+                                            <li><a href="game-details.html">Mini Diggers</a></li>
+                                            <li><a href="game-details.html">VR & Arcade</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>  
+                        </div>
+                    </div>
+                    <div class="column col-lg-3 col-md-6 col-sm-12">
+                        <div class="footer-widget info-widget">
+                            <ul class="contact-info">
+                                <li><strong>Phone</strong> <br><a href="tel:666-888-000">666 888 000</a></li>
+                                <li><strong>Address</strong> <br>88 road, broklyn street <br>new york, usa</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="outer-container">
+                <div class="bottom-shape-box"><div class="bg-shape"></div></div>
+                <div class="auto-container">
+                    <div class="scroll-to-top scroll-to-target" data-target="html"><span class="flaticon-up-arrow"></span></div>
+                    <div class="row clearfix">
+                        <div class="column col-lg-6 col-md-12 col-sm-12">
+                            <div class="copyright"><span class="logo-icon"></span> &copy; Copyrights 2019 <a href="#">Sintix</a> - All Rights Reserved</div>
+                        </div>
+                        <div class="column col-lg-6 col-md-12 col-sm-12">
+                            <div class="social-links">
+                                <ul class="default-social-links">
+                                    <li><a href="#"><span class="fab fa-facebook-square"></span></a></li>
+                                    <li><a href="#"><span class="fab fa-instagram"></span></a></li>
+                                    <li><a href="#"><span class="fab fa-linkedin-in"></span></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script src="js/jquery.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/scrollbar.js"></script>
+<script src="js/script.js"></script>
+<script src="login.js"></script>
+
+</body>
+</html>
